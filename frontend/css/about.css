@@ -1,0 +1,226 @@
+.about-hero {
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 64px;
+  align-items: center;
+  padding-top: 64px;
+}
+
+.about-hero h1 {
+  font-size: 56px;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+
+.about-hero h1 span {
+  color: var(--primary);
+}
+
+.about-hero img {
+  width: 480px;
+  height: 420px;
+  border-radius: var(--radius-lg);
+}
+
+.counters {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 80px;
+  padding: 40px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.counters b {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 40px;
+  color: var(--text-strong);
+}
+
+.counters span {
+  color: var(--muted);
+}
+
+.values,
+.team,
+.faq,
+.contact {
+  margin-top: 96px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.value-card {
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.value-icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius);
+  background: rgba(59, 113, 254, 0.1);
+  color: var(--primary);
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.value-card h4 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.value-card p {
+  color: var(--muted);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.member {
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-soft);
+  text-align: center;
+}
+
+.member-avatar {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-head);
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.member h4 {
+  font-size: 16px;
+}
+
+.member p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.faq-list {
+  margin-top: 40px;
+  border-top: 1px solid var(--border);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+
+.faq-q {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 24px 0;
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-strong);
+  text-align: left;
+}
+
+.faq-q span {
+  font-size: 24px;
+  color: var(--primary);
+  transition: transform 0.3s;
+}
+
+.faq-item.open .faq-q span {
+  transform: rotate(45deg);
+}
+
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.faq-a p {
+  padding-bottom: 24px;
+  color: var(--muted);
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+}
+
+.contact-info {
+  list-style: none;
+  margin-top: 32px;
+  display: grid;
+  gap: 20px;
+}
+
+.contact-info b {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.contact-form {
+  display: grid;
+  gap: 12px;
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-soft);
+}
+
+.contact-form textarea {
+  height: auto;
+  padding: 12px 16px;
+  resize: vertical;
+}
+
+@media (max-width: 900px) {
+  .about-hero,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero img {
+    width: 100%;
+    height: auto;
+  }
+
+  .about-hero h1 {
+    font-size: 40px;
+  }
+
+  .values-grid,
+  .team-grid,
+  .counters {
+    grid-template-columns: 1fr 1fr;
+  }
+}
